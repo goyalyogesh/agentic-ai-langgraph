@@ -6,6 +6,13 @@ This project is a Travel Booking Workflow application built using **LangGraph** 
 
     pip install -r requirements.txt
     python langgraph_workflow_simulate.py
+    git init
+    git add .
+    git commit -m "Initial Commit"
+    git remote add origin [REMOTE_URL]
+    git push -u origin master
+
+  
 
 ## Core Purpose
 
